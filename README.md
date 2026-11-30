@@ -2,7 +2,7 @@
 
 # Mahmoud Abdelrahman
 
-**Data Engineer** 
+**Data Engineer**
 
 Computer & Data Science Student @ Alexandria University
 
@@ -29,10 +29,11 @@ I learn by building real-world projects and tracing how data moves from raw sour
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Databases**
+**Databases & Data Warehousing**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 
 **Big Data & Orchestration**
 
@@ -40,15 +41,15 @@ I learn by building real-world projects and tracing how data moves from raw sour
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop%20%2F%20HDFS-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
 
 **Data Platforms**
 
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 
-**Cloud**
+**Cloud & Storage**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
@@ -111,6 +112,7 @@ Local end-to-end pipeline following the Medallion Architecture (Bronze → Silve
 </table>
 
 ---
+
 ## Contact
 
 - **LinkedIn:** [mahmoud-abdelrahman](https://www.linkedin.com/in/mahmoud-abdelrahman-16533b330/)
