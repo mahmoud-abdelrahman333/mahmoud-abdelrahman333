@@ -1,74 +1,51 @@
-# Hi, I'm Mahmoud Abdelrahman
+# Mahmoud Abdelrahman
 
-### Data Engineer
+**Data Engineer** · Computer & Data Science Student at Alexandria University
 
-I'm a Computer and Data Science student at Alexandria University, passionate about building data pipelines, working with large-scale data, and understanding distributed systems.
-
-I enjoy learning by building real-world projects and exploring how data moves from raw sources to meaningful insights.
+I build data pipelines and work with large-scale data, with a focus on distributed systems. I learn by building real-world projects and tracing how data moves from raw sources to meaningful insights.
 
 ---
 
-### 🛠️ Tech Stack
+## Tech Stack
 
-**Programming Languages**
-- Python
-- Java
-- C++
-
-**Databases & Query Languages**
-- SQL
-- MySQL
-- PostgreSQL
-
-**Data Engineering & Big Data**
-- Apache Spark
-- Apache Airflow
-- Apache Kafka
-- Hadoop / HDFS
-- MinIO
-  
-### Data Platforms
-- Snowflake
-- Databricks
-- Google BigQuery
-  
-**Tools & Systems**
-- Linux
-- Docker
-- Git & GitHub
+| Category | Tools |
+|---|---|
+| **Languages** | Python, Java, C++ |
+| **Databases** | SQL, MySQL, PostgreSQL |
+| **Big Data & Orchestration** | Apache Spark, Apache Airflow, Apache Kafka, Hadoop/HDFS, MinIO |
+| **Data Platforms** | Snowflake, Databricks, Google BigQuery |
+| **Tools & Systems** | Linux, Docker, Git & GitHub |
 
 ---
 
-### 🚀 Featured Projects
+## Featured Projects
 
-**MovieLens Data Platform**
-- Built an end-to-end data platform using Amazon S3, Snowflake, and dbt.
-- Developed SQL analytics and an interactive Streamlit dashboard.
-- Implemented a personalized movie recommendation system using PySpark MLlib ALS.
-- Generated over 1.38 million recommendations for 138K+ users.
+### [MovieLens Data Platform](https://github.com/mahmoud-abdelrahman333/movielens-data-platform)
+End-to-end data platform for movie analytics and recommendations.
+- Built the platform on Amazon S3, Snowflake, and dbt, with SQL analytics and an interactive Streamlit dashboard
+- Implemented a recommendation system using PySpark MLlib ALS
+- Generated 1.38M+ recommendations for 138K+ users
 
-[View Repository](https://github.com/mahmoud-abdelrahman333/movielens-data-platform)
+**Stack:** S3 · Snowflake · dbt · PySpark · Streamlit
 
-**NYC Taxi Data Pipeline**
-- Building a local end-to-end data engineering pipeline.
-- Working with Apache Spark, Airflow, MinIO, and PostgreSQL.
-- Exploring the Medallion Architecture (Bronze, Silver, Gold).
+### [H&M Data Pipeline](https://github.com/mahmoud-abdelrahman333/HM-recommendation-data-pipeline)
+Streaming and batch pipeline for product recommendations.
+- Ingested data through Kafka and stored it in HDFS
+- Processed customer and product data with PySpark to generate recommendations
+- Stored results in PostgreSQL and exposed them through a FastAPI service
 
-[View Repository](https://github.com/mahmoud-abdelrahman333/NYC_Taxi_Pipeline)
+**Stack:** Kafka · HDFS · PySpark · PostgreSQL · FastAPI
 
-**H&M Data Pipeline**
-- Built a data pipeline integrating Kafka, HDFS, and PySpark.
-- Processed customer and product data to generate recommendations.
-- Stored processed results in PostgreSQL and exposed them through FastAPI.
+### [NYC Taxi Data Pipeline](https://github.com/mahmoud-abdelrahman333/NYC_Taxi_Pipeline) *(in progress)*
+Local end-to-end pipeline following the Medallion Architecture (Bronze → Silver → Gold).
+- Orchestrated with Airflow, processed with Spark, with MinIO as object storage and PostgreSQL as the serving layer
 
-[View Repository](https://github.com/mahmoud-abdelrahman333/HM-recommendation-data-pipeline)
+**Stack:** Spark · Airflow · MinIO · PostgreSQL
 
 ---
 
-### 🤝 Connect With Me
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mahmoud-abdelrahman-16533b330/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/mahmoud-abdelrahman333)
-
-📧 **Email:** mahmoudabdelrahman713@gmail.com
+- **LinkedIn:** [mahmoud-abdelrahman](https://www.linkedin.com/in/mahmoud-abdelrahman-16533b330/)
+- **GitHub:** [mahmoud-abdelrahman333](https://github.com/mahmoud-abdelrahman333)
+- **Email:** mahmoudabdelrahman713@gmail.com
