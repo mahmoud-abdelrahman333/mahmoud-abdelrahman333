@@ -36,7 +36,7 @@ Streaming and batch pipeline for product recommendations.
 
 **Stack:** Kafka · HDFS · PySpark · PostgreSQL · FastAPI
 
-### [NYC Taxi Data Pipeline](https://github.com/mahmoud-abdelrahman333/NYC_Taxi_Pipeline) *(in progress)*
+### [NYC Taxi Data Pipeline](https://github.com/mahmoud-abdelrahman333/NYC_Taxi_Pipeline) 
 Local end-to-end pipeline following the Medallion Architecture (Bronze → Silver → Gold).
 - Orchestrated with Airflow, processed with Spark, with MinIO as object storage and PostgreSQL as the serving layer
 
