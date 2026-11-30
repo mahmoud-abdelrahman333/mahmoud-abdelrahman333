@@ -26,7 +26,12 @@ I enjoy learning by building real-world projects and exploring how data moves fr
 - Apache Kafka
 - Hadoop / HDFS
 - MinIO
-
+  
+### Data Platforms
+- Snowflake
+- Databricks
+- Google BigQuery
+  
 **Tools & Systems**
 - Linux
 - Docker
